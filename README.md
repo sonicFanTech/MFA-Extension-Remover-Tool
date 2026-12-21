@@ -4,7 +4,7 @@
 --------
 **MFA Extension Remover** is a Tool made in **C#** with the **Avalonia GUI Framework**
 
-This **Tool** is **Deliberately designed** to look like **Clickteam Fusion 2.5** is Layout, for CTF users to beter understand how to use the Tool
+This **Tool** is **Deliberately designed** to look like **Clickteam Fusion 2.5**, it's Layout, for CTF users to better understand how to use the Tool
 
 ## usage
 ---------
